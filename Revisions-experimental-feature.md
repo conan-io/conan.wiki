@@ -52,8 +52,8 @@ The general idea is, you shouldn't notice any difference in the client, but the 
 Just install Conan 1.10.1 (when released, 1.10.0 has the server broken :P)
 
 - Enabling stage 1 (compatibility mode):
-To activate ApiV2 in the client you have to set CONAN_API_V2_BLOCKED=0 in the client.
+To activate ApiV2 in the client you have to set `CONAN_API_V2_BLOCKED=0` in the client.
 
 - Enabling stage 2 (full revisions mode):
-Set CONAN_CLIENT_REVISIONS_ENABLED=1 in the client.
+Set `CONAN_CLIENT_REVISIONS_ENABLED=1` in the client.
 
