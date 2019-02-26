@@ -26,6 +26,12 @@ Examples:
 
     - If you generate and upload N binary packages for a recipe revision, if you upload the revision you HAVE TO generate and upload again the N binaries if you want them to be used with the new recipe.
 
+## Status
+
+In the client: develop branch and from `Conan 1.13`.
+In the server: 
+   - `conan_server` from develop branch and from `Conan 1.13`.
+   - `Artifactory` comming soon.
 
 ## More about revisions...
 
